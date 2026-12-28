@@ -1,0 +1,29 @@
+# ---- MIDUS / ICPSR data: do NOT commit (terms of use forbid redistribution)
+*.tsv
+*.csv
+*.sav
+*.dta
+*.sas7bdat
+*.rda
+*.RData
+ICPSR_*/
+data/
+
+# ICPSR documentation (link to ICPSR instead)
+*Codebook*.pdf
+*Documentation*.pdf
+*Questionnaire*.pdf
+
+# ---- Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

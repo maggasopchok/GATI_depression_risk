@@ -1,0 +1,134 @@
+{
+  "version": "logreg-sleep-basic-cortisol-v1",
+  "bias": -2.172066,
+  "features": [
+    {
+      "id": "sleep_quality_psqi",
+      "label": "Sleep quality score (PSQI)",
+      "unit": "points",
+      "source": "input",
+      "min": 0,
+      "max": 21,
+      "step": 1,
+      "mean": 5.969072,
+      "std": 3.487826,
+      "weight": 0.792539,
+      "help": "Pittsburgh Sleep Quality Index total, 0–21. Higher = worse sleep."
+    },
+    {
+      "id": "sleep_efficiency",
+      "label": "Sleep efficiency",
+      "unit": "%",
+      "source": "input",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "mean": 81.129325,
+      "std": 6.30804,
+      "weight": -0.235527,
+      "help": "Time asleep ÷ time in bed × 100, averaged over 7 nights."
+    },
+    {
+      "id": "sleep_duration_sd",
+      "label": "Night-to-night variation in sleep",
+      "unit": "minutes",
+      "source": "input",
+      "min": 0,
+      "max": 300,
+      "step": 1,
+      "mean": 54.892085,
+      "std": 18.327818,
+      "weight": -0.075813,
+      "help": "Standard deviation of total sleep time over 7 nights."
+    },
+    {
+      "id": "age",
+      "label": "Age",
+      "unit": "years",
+      "source": "input",
+      "min": 18,
+      "max": 100,
+      "step": 1,
+      "mean": 57.334583,
+      "std": 11.680676,
+      "weight": -0.471029
+    },
+    {
+      "id": "male",
+      "label": "Sex",
+      "unit": "",
+      "source": "input",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "mean": 0.452671,
+      "std": 0.497755,
+      "weight": 0.032499,
+      "help": "1 = male, 0 = female."
+    },
+    {
+      "id": "bmi",
+      "label": "Body mass index",
+      "unit": "kg/m²",
+      "source": "input",
+      "min": 12,
+      "max": 60,
+      "step": 0.1,
+      "mean": 29.598604,
+      "std": 6.502421,
+      "weight": 0.117532,
+      "help": "Weight (kg) ÷ height (m)²."
+    },
+    {
+      "id": "cortisol_mean",
+      "label": "Average salivary cortisol",
+      "unit": "nmol/L",
+      "source": "input",
+      "min": 0,
+      "max": 100,
+      "step": 0.1,
+      "mean": 10.58929,
+      "std": 6.589759,
+      "weight": -0.145162,
+      "help": "Average of 4 saliva samples: on waking, 30 min after waking, before lunch, at bedtime."
+    }
+  ],
+  "levels": [
+    {
+      "max": 0.102,
+      "label": "Low",
+      "color": "#4f6b45",
+      "message": "Your answers suggest a low risk of depression right now. This is a screening result, not a diagnosis.",
+      "advice": [
+        "Keep a regular sleep schedule, going to bed and waking up at about the same time every day.",
+        "Stay active: aim for at least 150 minutes of moderate activity a week.",
+        "Keep in touch with family, friends or your community."
+      ]
+    },
+    {
+      "max": 0.273,
+      "label": "Moderate",
+      "color": "#a87a1c",
+      "message": "Your answers suggest some signs linked to depression. This is not a diagnosis, but it is worth paying attention to.",
+      "advice": [
+        "Improve your sleep first: fixed bed and wake times, less screen time before bed, limit caffeine after noon.",
+        "Add light exercise, such as a 30-minute walk on most days.",
+        "Talk with someone you trust about how you have been feeling.",
+        "If these feelings last more than two weeks, consider talking to a doctor."
+      ]
+    },
+    {
+      "max": 1.0,
+      "label": "High",
+      "color": "#9e3b30",
+      "message": "Your answers show several signs linked to depression. This is not a diagnosis. We recommend talking to a doctor or mental health professional.",
+      "advice": [
+        "Please see a doctor or mental health professional soon.",
+        "Work on regular sleep: fixed bed and wake times every day.",
+        "Gentle daily activity, such as a short walk, can help.",
+        "Let a family member or friend know how you are feeling.",
+        "If you ever think about harming yourself, contact emergency services or a crisis line right away."
+      ]
+    }
+  ]
+}

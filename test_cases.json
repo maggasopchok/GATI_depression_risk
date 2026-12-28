@@ -1,0 +1,44 @@
+[
+  {
+    "level": "Low",
+    "inputs": {
+      "sleep_quality_psqi": 4,
+      "sleep_efficiency": 84,
+      "sleep_duration_sd": 78,
+      "age": 66,
+      "male": 0.0,
+      "bmi": 26.3,
+      "cortisol_mean": 14.4
+    },
+    "predict_proba": 0.034065,
+    "web_formula": 0.034065
+  },
+  {
+    "level": "Moderate",
+    "inputs": {
+      "sleep_quality_psqi": 7,
+      "sleep_efficiency": 75,
+      "sleep_duration_sd": 54,
+      "age": 55,
+      "male": 1.0,
+      "bmi": 31.8,
+      "cortisol_mean": 9.8
+    },
+    "predict_proba": 0.179726,
+    "web_formula": 0.179726
+  },
+  {
+    "level": "High",
+    "inputs": {
+      "sleep_quality_psqi": 10,
+      "sleep_efficiency": 68,
+      "sleep_duration_sd": 35,
+      "age": 46,
+      "male": 1.0,
+      "bmi": 36.1,
+      "cortisol_mean": 6.1
+    },
+    "predict_proba": 0.506399,
+    "web_formula": 0.506399
+  }
+]
